@@ -1,2 +1,1 @@
-Mongi w/Vertx async driver
-Mongi w/Vertx RX Observables driver
+Mongi is a simple ORM solution for MongoDB to hep overcome some of the limitations relating to Monogo within a java based envioment. Java doesnt undertand json in any useful way and as such most frameworks marshall json into POJO objects and Vice versa.
